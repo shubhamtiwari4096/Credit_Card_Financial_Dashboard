@@ -2,8 +2,8 @@
 
 ## Dashboard Preview
 
-![Customer Dashboard](screenshots/customer_dashboard.png)
-![Transaction Dashboard](screenshots/transaction_dashboard.png)
+![Customer Dashboard](screenshots/Customer_Dashboard.jpg)
+![Transaction Dashboard](screenshots/Transaction_Dashboard.jpg)
 
 ## Project Overview
 This project analyzes credit card transaction and customer data to identify revenue drivers, customer behavior, and spending patterns.
