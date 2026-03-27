@@ -1,36 +1,46 @@
 # Credit Card Analytics Dashboard (Power BI)
 
-## Dashboard Preview
+## Business Problem
+Banks need to continuously monitor credit card performance to optimize revenue, reduce risk exposure, and improve customer segmentation for better decision-making.
 
+## Dashboard Preview
 ![Customer Dashboard](screenshots/Customer_Dashboard.jpg)
 ![Transaction Dashboard](screenshots/Transaction_Dashboard.jpg)
 
 ## Project Overview
-This project analyzes credit card transaction and customer data to identify revenue drivers, customer behavior, and spending patterns.
+This project focuses on analyzing credit card data to uncover revenue concentration, customer segmentation patterns, and transaction trends, with an emphasis on translating insights into business decisions.
 
 ## Objective
-To build an interactive Power BI dashboard that helps stakeholders monitor performance, analyze trends, and make data-driven decisions.
+To build an interactive Power BI dashboard that enables stakeholders to monitor key performance metrics, identify trends, and make data-driven strategic decisions.
 
 ## Tools Used
-- Power BI
-- DAX
-- Excel / CSV
+- Power BI  
+- DAX  
+- Excel / CSV  
+
+## Metrics Tracked
+- Total Revenue  
+- Transaction Volume  
+- Customer Segmentation (Gender, Region, Card Type)  
+- Spending Patterns  
+- Weekly Performance Trends  
 
 ## Key Insights
+- Revenue concentration is highly skewed (~80–90%) towards specific card types, indicating dependency risk  
+- Male customers contribute higher revenue, highlighting opportunities for targeted segmentation  
+- Top 3 regions account for the majority of transactions, reflecting geographic concentration risk  
+- Analysis highlights potential over-reliance on limited revenue sources, signaling the need for diversification strategies  
 
-- Revenue is highly concentrated in the Blue card segment (~80%), indicating dependency risk.  
-- Swipe transactions dominate (~35M), showing low digital payment adoption.  
-- Businessman and middle-aged customers (40–60) are the highest contributors.  
-- Spending is mainly necessity-driven (bills, fuel, groceries).  
-- Revenue is concentrated in key regions (TX, NY, CA).
+## Decision Impact
+This dashboard can support:
+- Identification of high-value customer segments  
+- Optimization of credit card offerings  
+- Monitoring of performance trends and risk indicators  
+- Data-driven marketing and pricing strategies  
 
 ## Files Included
-
-- Customer Dashboard (PDF)
-- Transaction Dashboard (PDF)
-
-## Outcome
-This project demonstrates the ability to transform raw data into actionable insights using Power BI.
+- Customer Dashboard (PDF)  
+- Transaction Dashboard (PDF)  
 
 ## Author
 Shubham Tiwari
